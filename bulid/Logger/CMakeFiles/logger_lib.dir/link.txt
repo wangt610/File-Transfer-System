@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblogger_lib.a  CMakeFiles/logger_lib.dir/src/AppendFile.cpp.o CMakeFiles/logger_lib.dir/src/LogFile.cpp.o CMakeFiles/logger_lib.dir/src/LogMessage.cpp.o CMakeFiles/logger_lib.dir/src/Logger.cpp.o CMakeFiles/logger_lib.dir/src/Timestamp.cpp.o
+/usr/bin/ranlib liblogger_lib.a

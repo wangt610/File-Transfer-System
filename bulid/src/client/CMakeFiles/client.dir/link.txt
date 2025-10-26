@@ -1,0 +1,1 @@
+/usr/bin/c++    -rdynamic CMakeFiles/client.dir/cilent.cpp.o  -o ../../../bin/client  -lmuduo_net -lmuduo_base -lpthread 

@@ -1,0 +1,104 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../Logger/include/AppendFile.hpp
+string
+-
+iostream
+-
+memory
+-
+stdio.h
+-
+
+../Logger/include/LogCommon.hpp
+string
+-
+map
+-
+
+../Logger/include/LogFile.hpp
+string
+-
+mutex
+-
+memory
+-
+time.h
+-
+Timestamp.hpp
+../Logger/include/Timestamp.hpp
+Logger.hpp
+../Logger/include/Logger.hpp
+LogCommon.hpp
+../Logger/include/LogCommon.hpp
+LogMessage.hpp
+../Logger/include/LogMessage.hpp
+AppendFile.hpp
+../Logger/include/AppendFile.hpp
+
+../Logger/include/LogMessage.hpp
+string
+-
+sstream
+-
+LogCommon.hpp
+../Logger/include/LogCommon.hpp
+Timestamp.hpp
+../Logger/include/Timestamp.hpp
+
+../Logger/include/Logger.hpp
+LogMessage.hpp
+../Logger/include/LogMessage.hpp
+functional
+-
+
+../Logger/include/Timestamp.hpp
+stdint.h
+-
+string
+-
+sys/time.h
+-
+ctime
+-
+
+/home/wangt/项目/File Transfer System/Logger/src/AppendFile.cpp
+AppendFile.hpp
+/home/wangt/项目/File Transfer System/Logger/src/AppendFile.hpp
+assert.h
+-
+error.h
+-
+string
+-
+cstring
+-
+
+/home/wangt/项目/File Transfer System/Logger/src/LogFile.cpp
+sys/types.h
+-
+unistd.h
+-
+LogFile.hpp
+/home/wangt/项目/File Transfer System/Logger/src/LogFile.hpp
+
+/home/wangt/项目/File Transfer System/Logger/src/LogMessage.cpp
+LogMessage.hpp
+/home/wangt/项目/File Transfer System/Logger/src/LogMessage.hpp
+
+/home/wangt/项目/File Transfer System/Logger/src/Logger.cpp
+Logger.hpp
+/home/wangt/项目/File Transfer System/Logger/src/Logger.hpp
+iostream
+-
+
+/home/wangt/项目/File Transfer System/Logger/src/Timestamp.cpp
+Timestamp.hpp
+/home/wangt/项目/File Transfer System/Logger/src/Timestamp.hpp
+

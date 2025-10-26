@@ -1,0 +1,10 @@
+/home/wangt/项目/File Transfer System/bulid/CMakeFiles/rebuild_cache.dir
+/home/wangt/项目/File Transfer System/bulid/CMakeFiles/edit_cache.dir
+/home/wangt/项目/File Transfer System/bulid/src/CMakeFiles/rebuild_cache.dir
+/home/wangt/项目/File Transfer System/bulid/src/CMakeFiles/edit_cache.dir
+/home/wangt/项目/File Transfer System/bulid/src/server/CMakeFiles/rebuild_cache.dir
+/home/wangt/项目/File Transfer System/bulid/src/server/CMakeFiles/edit_cache.dir
+/home/wangt/项目/File Transfer System/bulid/src/server/CMakeFiles/server.dir
+/home/wangt/项目/File Transfer System/bulid/src/client/CMakeFiles/rebuild_cache.dir
+/home/wangt/项目/File Transfer System/bulid/src/client/CMakeFiles/edit_cache.dir
+/home/wangt/项目/File Transfer System/bulid/src/client/CMakeFiles/client.dir
